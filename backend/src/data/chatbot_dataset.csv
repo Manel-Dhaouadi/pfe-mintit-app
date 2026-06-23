@@ -1,0 +1,121 @@
+userId,content,isBot,timestamp
+user_123,Comment faire le picking des produits ?,false,2025-06-04T02:00:00Z
+user_123,"Le picking consiste à ramasser les produits commandés dans l'entrepôt. Voici les étapes :
+1. Consultez la liste des produits à ramasser sur l'écran Picker.
+2. Rendez-vous à l'emplacement indiqué (ex. : A-10-G1).
+3. Scannez le code-barres du produit pour vérifier.
+4. Marquez le produit comme ramassé en glissant ou en appuyant sur ""Ramasser"".
+5. Une fois tous les produits ramassés, passez au tri des commandes.",true,2025-06-04T02:00:05Z
+user_123,scan,false,2025-06-04T02:01:00Z
+user_123,"Pour scanner : Ouvrez l'écran Scanner → Scannez le code-barres → Sélectionnez le type → Scannez l'emplacement EAN-13 → Enregistrez !",true,2025-06-04T02:01:05Z
+user_123,scanner,false,2025-06-04T02:02:00Z
+user_123,"Le scanner permet d'enregistrer les produits et leurs emplacements dans l'entrepôt Carrefour. Scannez le code-barres puis l'emplacement !",true,2025-06-04T02:02:05Z
+user_123,scanning,false,2025-06-04T02:03:00Z
+user_123,"Le scanning est essentiel pour tracer les produits. Scannez d'abord le produit, puis son emplacement EAN-13 pour l'enregistrer correctement.",true,2025-06-04T02:03:05Z
+user_123,code,false,2025-06-04T02:04:00Z
+user_123,"Les codes utilisés : Code-barres produit (8-13 chiffres) et code EAN-13 emplacement (format 000ZZRRCGGG9). Scannez les deux pour valider !",true,2025-06-04T02:04:05Z
+user_123,EAN-13,false,2025-06-04T02:05:00Z
+user_123,"Code EAN-13 d'emplacement : 13 chiffres commençant par 000. Format : 000+Zone(A-Z=01-26)+Rayon(01-99)+Côté(1=G,2=D)+Gondole(1-5)+Checksum. Ex: 0009110307009 = A-10-G1.",true,2025-06-04T02:05:05Z
+user_123,ramassage,false,2025-06-04T02:06:00Z
+user_123,"Le ramassage (picking) : Consultez votre liste → Allez à l'emplacement → Scannez le produit → Marquez comme ramassé. Suivez l'ordre pour optimiser !",true,2025-06-04T02:06:05Z
+user_123,ramasse,false,2025-06-04T02:07:00Z
+user_123,"Pour ramasser : Trouvez le produit à l'emplacement indiqué → Vérifiez le code-barres → Glissez ou appuyez sur 'Ramasser' → Continuez avec le suivant !",true,2025-06-04T02:07:05Z
+user_123,produit,false,2025-06-04T02:08:00Z
+user_123,"Gestion des produits : Scannez le code-barres → Classez par type (solide/liquide/fragile) → Vérifiez l'emplacement → Marquez comme traité !",true,2025-06-04T02:08:05Z
+user_123,code EAN-13,false,2025-06-04T02:09:00Z
+user_123,"Le code EAN-13 identifie l'emplacement. Structure : 000 + Zone(A-Z) + Rayon + Côté(G/D) + Gondole + Checksum. Calculez le checksum pour valider !",true,2025-06-04T02:09:05Z
+user_123,code a barre,false,2025-06-04T02:10:00Z
+user_123,"Code-barres produit : 8 à 13 chiffres identifiant le produit. Scannez-le pour vérifier la correspondance avec votre liste de picking !",true,2025-06-04T02:10:05Z
+user_123,code d'emplacement,false,2025-06-04T02:11:00Z
+user_123,"Code d'emplacement EAN-13 : Localise précisément le produit dans l'entrepôt. Format : Zone-Rayon-Côté-Gondole. Ex: A-10-G1 = 0009110307009.",true,2025-06-04T02:11:05Z
+user_123,picker,false,2025-06-04T02:12:00Z
+user_123,"Interface Picker : Votre outil principal ! Liste des produits à ramasser, emplacements, codes-barres, et bouton 'Ramasser'. Suivez l'ordre affiché !",true,2025-06-04T02:12:05Z
+user_123,carrefour,false,2025-06-04T02:13:00Z
+user_123,"Chez Carrefour, nous utilisons un système de picking optimisé. Scannez, ramassez, triez ! L'efficacité et la précision sont nos priorités !",true,2025-06-04T02:13:05Z
+user_123,magasin,false,2025-06-04T02:14:00Z
+user_123,"Dans notre magasin Carrefour, chaque emplacement est codé EAN-13. Utilisez le scanner pour localiser et enregistrer les produits efficacement !",true,2025-06-04T02:14:05Z
+user_123,emplacement,false,2025-06-04T02:15:00Z
+user_123,"Emplacement format : Zone(A-Z) + Rayon(01-99) + Côté(G=Gauche,D=Droite) + Gondole(1-5). Ex: B-05-D2. Code EAN-13 correspondant obligatoire !",true,2025-06-04T02:15:05Z
+user_123,gondole,false,2025-06-04T02:16:00Z
+user_123,"Gondole : Structure de rangement numérotée 1 à 5. Position finale dans l'emplacement. Ex: A-10-G3 = Zone A, Rayon 10, Gauche, Gondole 3.",true,2025-06-04T02:16:05Z
+user_123,rayon,false,2025-06-04T02:17:00Z
+user_123,"Rayon : Section de l'entrepôt numérotée 01 à 99. Partie du code d'emplacement. Ex: Rayon 15 dans A-15-G1.",true,2025-06-04T02:17:05Z
+user_123,zone,false,2025-06-04T02:18:00Z
+user_123,"Zone : Section alphabétique de l'entrepôt (A à Z). Première partie de l'emplacement. Zone A = code 01, Zone B = 02, etc.",true,2025-06-04T02:18:05Z
+user_123,checksum,false,2025-06-04T02:19:00Z
+user_123,"Checksum EAN-13 : Dernier chiffre de contrôle. Calcul : Somme(chiffres impairs × 1 + chiffres pairs × 3). Checksum = (10 - (somme % 10)) % 10.",true,2025-06-04T02:19:05Z
+user_123,pointage,false,2025-06-04T02:20:00Z
+user_123,"Pointage : Système de suivi du temps de travail. Démarrez le pointage avant le picking, arrêtez après. Optimisez votre performance !",true,2025-06-04T02:20:05Z
+user_123,commande,false,2025-06-04T02:21:00Z
+user_123,"Commande : Liste des produits à ramasser pour un client. Suivez l'ordre affiché, scannez chaque produit, marquez comme ramassé !",true,2025-06-04T02:21:05Z
+user_123,tri,false,2025-06-04T02:22:00Z
+user_123,"Tri des commandes : Après le picking, organisez les produits par commande. Séparez fragile/liquide/solide pour l'emballage optimal !",true,2025-06-04T02:22:05Z
+user_123,fragile,false,2025-06-04T02:23:00Z
+user_123,"Produits fragiles : Manipulation délicate requise ! Ramassez en dernier, placez au-dessus, emballez avec protection. Évitez les chocs !",true,2025-06-04T02:23:05Z
+user_123,liquide,false,2025-06-04T02:24:00Z
+user_123,"Produits liquides : Vérifiez l'étanchéité, placez debout, isolez des autres produits. Risque de fuite = signalement immédiat !",true,2025-06-04T02:24:05Z
+user_123,solide,false,2025-06-04T02:25:00Z
+user_123,"Produits solides : Base de l'emballage. Ramassez en premier, placez au fond, supportent le poids des autres produits !",true,2025-06-04T02:25:05Z
+user_123,erreur,false,2025-06-04T02:26:00Z
+user_123,"En cas d'erreur : Annulez l'opération → Rescannez le bon code → Signalez si problème persiste. Vérifiez toujours avant validation !",true,2025-06-04T02:26:05Z
+user_123,problème,false,2025-06-04T02:27:00Z
+user_123,"Problème technique : Nettoyez l'objectif → Relancez l'app → Vérifiez la connexion → Contactez le support si nécessaire. Redémarrage efficace !",true,2025-06-04T02:27:05Z
+user_123,manquant,false,2025-06-04T02:28:00Z
+user_123,"Produit manquant : Vérifiez l'emplacement → Cherchez dans les rayons adjacents → Signalez l'absence → Continuez avec les autres produits !",true,2025-06-04T02:28:05Z
+user_123,endommagé,false,2025-06-04T02:29:00Z
+user_123,"Produit endommagé : Ne pas ramasser → Signaler immédiatement → Chercher un produit de remplacement → Informer le superviseur !",true,2025-06-04T02:29:05Z
+user_123,optimisation,false,2025-06-04T02:30:00Z
+user_123,"Optimisation picking : Planifiez le parcours → Groupez par zone → Priorisez fragile en dernier → Utilisez le pointage pour mesurer !",true,2025-06-04T02:30:05Z
+user_123,performance,false,2025-06-04T02:31:00Z
+user_123,"Performance : Suivez vos statistiques → Réduisez les erreurs → Optimisez le temps → Respectez les procédures qualité !",true,2025-06-04T02:31:05Z
+user_123,aide,false,2025-06-04T02:32:00Z
+user_123,"Besoin d'aide ? Consultez ce chat → Vérifiez les procédures → Contactez votre superviseur → Formation continue disponible !",true,2025-06-04T02:32:05Z
+user_123,formation,false,2025-06-04T02:33:00Z
+user_123,"Formation picking : Scanning → Ramassage → Tri → Optimisation. Pratique régulière = expertise ! Posez vos questions ici !",true,2025-06-04T02:33:05Z
+user_123,superviseur,false,2025-06-04T02:34:00Z
+user_123,"Superviseur : Contact pour problèmes techniques majeurs, produits manquants récurrents, ou questions sur les procédures spéciales !",true,2025-06-04T02:34:05Z
+user_123,Quelles sont les bonnes pratiques pour le ramassage ?,false,2025-06-04T02:35:00Z
+user_123,"Bonnes pratiques picking :
+- Vérifiez emplacement + code-barres systématiquement
+- Priorisez : solides → liquides → fragiles
+- Organisez par type pour faciliter le tri
+- Utilisez le pointage pour optimiser
+- Signalez anomalies immédiatement",true,2025-06-04T02:35:05Z
+user_123,Comment scanner un produit ?,false,2025-06-04T02:36:00Z
+user_123,"Scanning produit :
+1. Écran Scanner → Scannez code-barres produit (8-13 chiffres)
+2. Sélectionnez type (solide/liquide/fragile)
+3. Scannez code EAN-13 emplacement (13 chiffres)
+4. Vérifiez checksum
+5. Enregistrez → Confirmation !",true,2025-06-04T02:36:05Z
+user_123,Comment vérifier un code EAN-13 ?,false,2025-06-04T02:37:00Z
+user_123,"Vérification EAN-13 :
+- 13 chiffres, débute par 000
+- Format : Zone(A-Z=01-26) + Rayon(01-99) + Côté(1=G,2=D) + Gondole(1-5) + Checksum
+- Calcul checksum : (chiffres impairs×1 + pairs×3), puis (10-(somme%10))%10
+Ex : 0009110307009 → A-10-G1",true,2025-06-04T02:37:05Z
+user_123,Que faire si je scanne un mauvais code-barres ?,false,2025-06-04T02:38:00Z
+user_123,"Mauvais scan :
+1. Vérifiez correspondance produit/emplacement
+2. Annulez via 'Réinitialiser'
+3. Rescannez le bon code
+4. Si persistant → Signalez erreur
+5. Nettoyez objectif scanner",true,2025-06-04T02:38:05Z
+user_123,Comment calculer le checksum EAN-13 ?,false,2025-06-04T02:39:00Z
+user_123,"Calcul checksum EAN-13 :
+1. Prenez les 12 premiers chiffres
+2. Multipliez positions impaires (1,3,5...) par 1
+3. Multipliez positions paires (2,4,6...) par 3
+4. Additionnez tout
+5. Checksum = (10 - (somme % 10)) % 10
+Ex : 000911030700X → X=9",true,2025-06-04T02:39:05Z
+user_123,salut,false,2025-06-04T02:40:00Z
+user_123,"Désolé, votre question ne semble pas liée au contexte de travail des employés Carrefour (picking, scanning, gestion d'entrepôt). Pouvez-vous reformuler pour une question sur le picking ou le scanning ?",true,2025-06-04T02:40:05Z
+user_123,météo,false,2025-06-04T02:41:00Z
+user_123,"Désolé, votre question ne semble pas liée au contexte de travail des employés Carrefour (picking, scanning, gestion d'entrepôt). Pouvez-vous reformuler pour une question sur le picking ou le scanning ?",true,2025-06-04T02:41:05Z
+user_123,football,false,2025-06-04T02:42:00Z
+user_123,"Désolé, votre question ne semble pas liée au contexte de travail des employés Carrefour (picking, scanning, gestion d'entrepôt). Pouvez-vous reformuler pour une question sur le picking ou le scanning ?",true,2025-06-04T02:42:05Z
+user_123,restaurant,false,2025-06-04T02:43:00Z
+user_123,"Désolé, votre question ne semble pas liée au contexte de travail des employés Carrefour (picking, scanning, gestion d'entrepôt). Pouvez-vous reformuler pour une question sur le picking ou le scanning ?",true,2025-06-04T02:43:05Z
+user_123,politique,false,2025-06-04T02:44:00Z
+user_123,"Désolé, votre question ne semble pas liée au contexte de travail des employés Carrefour (picking, scanning, gestion d'entrepôt). Pouvez-vous reformuler pour une question sur le picking ou le scanning ?",true,2025-06-04T02:44:05Z

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+      <rect fill="#f0f0f0" width="200" height="200"/>
+      <text x="100" y="100" font-family="Arial" font-size="20" text-anchor="middle" fill="#999">Image non disponible</text>
+      <text x="100" y="130" font-family="Arial" font-size="12" text-anchor="middle" fill="#999">Produit</text>
+    </svg>
